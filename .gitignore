@@ -1,0 +1,5 @@
+installed_apps.txt
+*.zip
+*.reg
+__pycache__/
+.DS_Store
